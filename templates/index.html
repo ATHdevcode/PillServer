@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	
+	<link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+	
+	
+	<title>
+		Set your pills
+	</title>
+</head>
+<body>
+	<center>
+
+	<div class="block" id="cont">
+	
+	</div>
+
+	<form method="POST" id="f">
+		<input type="number" min="0" max="23" name="timeh" class="time" id="t1" placeholder="19">
+		<label style="font-size: 40px;">:</label>
+		<input type="number" min="0" max="59" name="timem" class="time" id="t2" placeholder="30">
+
+		<br>
+
+
+		<select name="pilltype" id="pill" class="op" id="options">
+			<option value="A" selected>A</option>
+			<option value="B">B</option>
+			<option value="C" >C</option>
+			<option value="D">D</option>
+		</select>
+
+		<br>
+
+		<button name="set", type="submit" class="add">ADD</button>
+
+	</center>
+		 
+</select>
+	</form>
+	
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.0/socket.io.js"></script>
+
+	<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+	
+
+</body>
+</html>
